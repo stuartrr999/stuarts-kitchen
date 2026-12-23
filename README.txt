@@ -1,18 +1,23 @@
-STUART'S KITCHEN — STARTER WEBSITE
+STUART'S KITCHEN — FULL WEBSITE UPDATE
 
-Contents:
-- index.html: website home page
-- recipes/honey-chilli-belly-pork.html: first recipe page
+This package contains:
+- Homepage with illustrated recipe cards
+- Shared mobile-friendly stylesheet
+- Five individual recipe pages
+- Local SVG artwork for each recipe
+- Schema.org Recipe structured data on every recipe page
 
-The recipe page includes Schema.org Recipe JSON-LD so recipe-reading apps can identify ingredients, timings and instructions.
+Included recipes:
+1. Ninja Foodi OL550UK 1.5kg Roast Chicken
+2. Ninja Foodi OL550UK 1.5kg Pork Leg with Crackling
+3. Honey Chilli Belly Pork with Garlic-Soy Mangetout and Spiced Potato Wedges
+4. Quick & Spicy Chicken Chorizo Stew
+5. 500g Topside Beef in the Slow Cooker
 
-To publish free:
-1. Create a GitHub account (if you don't already have one).
-2. Create a new public repository named stuarts-kitchen.
-3. Upload the contents of this folder, keeping the recipes folder structure.
-4. In the repository, open Settings > Pages.
-5. Under Build and deployment, choose Deploy from a branch, select main and / (root), then Save.
-6. GitHub will provide a public address ending in github.io. Use the recipe page address in your app:
-   https://YOUR-USERNAME.github.io/stuarts-kitchen/recipes/honey-chilli-belly-pork.html
+PUBLISHING:
+1. Extract this ZIP.
+2. In GitHub repository stuartrr999/stuarts-kitchen, upload and replace index.html and styles.css.
+3. Upload the recipes and assets folders, keeping their folder structure.
+4. Commit changes. GitHub Pages should redeploy automatically.
 
-The address above is a template until the site is published. The site is not live yet.
+Homepage: https://stuartrr999.github.io/stuarts-kitchen/
