@@ -1,23 +1,13 @@
-STUART'S KITCHEN — FULL WEBSITE UPDATE
+STUART’S KITCHEN – PHOTO EDITION
 
-This package contains:
-- Homepage with illustrated recipe cards
-- Shared mobile-friendly stylesheet
-- Five individual recipe pages
-- Local SVG artwork for each recipe
-- Schema.org Recipe structured data on every recipe page
+This is a static website ready for GitHub Pages. It includes a responsive, photo-led homepage, searchable recipe cards, category shortcuts, five full recipe pages, and Recipe structured data already present on the recipe pages.
 
-Included recipes:
-1. Ninja Foodi OL550UK 1.5kg Roast Chicken
-2. Ninja Foodi OL550UK 1.5kg Pork Leg with Crackling
-3. Honey Chilli Belly Pork with Garlic-Soy Mangetout and Spiced Potato Wedges
-4. Quick & Spicy Chicken Chorizo Stew
-5. 500g Topside Beef in the Slow Cooker
-
-PUBLISHING:
+PUBLISH / UPDATE
 1. Extract this ZIP.
-2. In GitHub repository stuartrr999/stuarts-kitchen, upload and replace index.html and styles.css.
-3. Upload the recipes and assets folders, keeping their folder structure.
-4. Commit changes. GitHub Pages should redeploy automatically.
+2. Open your GitHub repository: stuartrr999/stuarts-kitchen.
+3. Upload the contents of the stuarts_kitchen_full folder to the repository root, replacing index.html and styles.css and replacing the recipes and assets folders.
+4. Commit the changes. GitHub Pages should publish automatically.
 
-Homepage: https://stuartrr999.github.io/stuarts-kitchen/
+Keep the folder structure exactly as supplied: index.html, styles.css, assets/, recipes/.
+
+The food photographs are AI-generated illustrative food images, not photographs of the actual dishes you cooked. Recipe timings are guides; follow your appliance manual and check food is safely cooked.
