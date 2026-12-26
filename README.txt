@@ -1,13 +1,18 @@
-STUART’S KITCHEN – PHOTO EDITION
+STUART'S KITCHEN – WEBSITE UPDATE
 
-This is a static website ready for GitHub Pages. It includes a responsive, photo-led homepage, searchable recipe cards, category shortcuts, five full recipe pages, and Recipe structured data already present on the recipe pages.
+This package contains the complete Stuart's Kitchen website, including the new
+Waffles with Streaky Bacon & Scrambled Eggs recipe and its food photograph.
 
-PUBLISH / UPDATE
-1. Extract this ZIP.
-2. Open your GitHub repository: stuartrr999/stuarts-kitchen.
-3. Upload the contents of the stuarts_kitchen_full folder to the repository root, replacing index.html and styles.css and replacing the recipes and assets folders.
-4. Commit the changes. GitHub Pages should publish automatically.
+PUBLISHING TO GITHUB PAGES
+1. Extract this ZIP file.
+2. Open your stuartrr999/stuarts-kitchen GitHub repository.
+3. Upload the contents of this folder to the repository root.
+4. Replace the existing index.html and styles.css, and replace the recipes and
+   assets folders with the supplied folders.
+5. Commit the changes. GitHub Pages should publish the update automatically.
 
-Keep the folder structure exactly as supplied: index.html, styles.css, assets/, recipes/.
+The website address remains:
+https://stuartrr999.github.io/stuarts-kitchen/
 
-The food photographs are AI-generated illustrative food images, not photographs of the actual dishes you cooked. Recipe timings are guides; follow your appliance manual and check food is safely cooked.
+The recipe page includes Recipe structured data (JSON-LD) to help recipe apps
+identify its ingredients, timings and instructions.
